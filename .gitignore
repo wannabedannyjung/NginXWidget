@@ -1,0 +1,17 @@
+# Build output
+nginx-widget/bin/
+nginx-widget/obj/
+nginx-widget/publish/
+
+# Unrelated artifacts (kept local, not part of widget)
+extract_nginx_conf_from_memory.py
+nginx_memory_extract/
+run_backup.bat
+
+# Editor / OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
